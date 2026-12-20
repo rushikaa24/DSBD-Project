@@ -1,6 +1,6 @@
 # 🎓 Placement Analysis & Intelligence System
 
-A full-stack, data-driven web application built with Python, Streamlit, Scikit-Learn, and Plotly. Designed to incorporate core concepts from the **Data Science and Big Data Lab** curriculum: **Data Preprocessing (CO1)**, **Predictive Classification & Regression (CO2 & CO4)**, and **Student Segmentation & Clustering (CO3)**.
+A full-stack, data-driven web application built with Python, Streamlit, Scikit-Learn, and Plotly. Here me and my contributors have made this project.  Designed to incorporate core concepts from the **Data Science and Big Data Lab** curriculum: **Data Preprocessing (CO1)**, **Predictive Classification & Regression (CO2 & CO4)**, and **Student Segmentation & Clustering (CO3)**.
 
 ---
 
@@ -44,7 +44,7 @@ DBMS project/
 |---|---|---|---|
 | **Admin / Placement Cell** | `admin` | `admin123` | Prof. K. Sharma (Head of Corporate Relations & TPO) |
 | **Admin / Coordinator** | `coordinator` | `coord123` | Dr. A. Verma (Department TPO Coordinator) |
-| **Student** | `pranay` | `student123` | Pranay Kumar (Roll ID: `STU202401`) |
+| **Student** | `rushika` | `student123` | Pranay Kumar (Roll ID: `STU202401`) |
 | **Student** | `rahul` | `student123` | Rahul Gupta (Roll ID: `STU202402`) |
 | **Student** | `sneha` | `student123` | Sneha Patil (Roll ID: `STU202403`) |
 
