@@ -1,18 +1,25 @@
 # 🎓 Placement Analysis & Intelligence System
 
-A full-stack, data-driven web application built with Python, Streamlit, Scikit-Learn, and Plotly. Here me and my contributors have made this project.  Designed to incorporate core concepts from the **Data Science and Big Data Lab** curriculum: **Data Preprocessing (CO1)**, **Predictive Classification & Regression (CO2 & CO4)**, and **Student Segmentation & Clustering (CO3)**.
+A full-stack, data-driven web application built with Python, Streamlit, Scikit-Learn, and Plotly.   Designed to incorporate core concepts from the **Data Science and Big Data Lab** curriculum: **Data Preprocessing (CO1)**, **Predictive Classification & Regression (CO2 & CO4)**, and **Student Segmentation & Clustering (CO3)**.
 
 ---
+## My role and key contributions: 
+Built collaboratively as a team project, where I led the student-facing analytics, data preparation pipeline, and automated report exports:
+• Data Cleaning & Feature Pipeline: Implemented missing-value handling, outlier capping, feature scaling, and dimensionality reduction so raw campus records train reliably.
+• Student Readiness & Gap Benchmarking: Designed the competency radar scoring logic, corporate tier eligibility checks, and interactive what-if outcome simulator.
+• Automated Dossier & CSV Exports: Built the one-click export engine generating downloadable cohort summaries and printable executive reports.
+• End-to-End Verification: Authored unit tests validating data transformations, model outputs, and tier assignments across 650 student records.
 
+—————- 
 ## 🚀 Key Highlights & Course Outcome (CO) Mapping
 
 | Module / Requirement | Syllabus Outcome | Implementation Architecture |
 |---|---|---|
 | **Role-Based Authentication** | System Security | SQLite database with salted SHA-256 password hashing. Multi-role access control (`Admin/Placement Cell` vs `Student`). |
-| **Data Preprocessing** | **CO1** | Missing value imputation (Mean/Median/Mode), Outlier detection & Winsorization (IQR & Z-score), One-Hot/Label encoding, Feature scaling (StandardScaler/MinMax), and PCA dimensionality reduction. |
-| **Predictive Modeling & Classification** | **CO2 & CO4** | 4-Algorithm Benchmark: **KNN, Decision Tree, Support Vector Machine (SVM), and Logistic Regression**. Full metrics: Confusion Matrix heatmaps, Accuracy, Precision, Recall, F1-Score, Cross-Validation, and ROC-AUC curves. |
-| **Package Regression** | **CO2 & CO4** | Continuous salary prediction (in LPA) using Linear Regression, Ridge, and Random Forest with MAE, RMSE, $R^2$, and feature importance insights. |
-| **Student Segmentation & Clustering** | **CO3** | Unsupervised **K-Means Clustering** with interactive **Elbow Method (WCSS)** and Silhouette scores. Automated assignment to **Tier 1 (Top Performers)**, **Tier 2 (Moderate)**, and **Tier 3 (Needs Foundation)** with institutional intervention blueprints. |
+| **Data Preprocessing** | Missing value imputation (Mean/Median/Mode), Outlier detection & Winsorization (IQR & Z-score), One-Hot/Label encoding, Feature scaling (StandardScaler/MinMax), and PCA dimensionality reduction. |
+| **Predictive Modeling & Classification** |  | 4-Algorithm Benchmark: **KNN, Decision Tree, Support Vector Machine (SVM), and Logistic Regression**. Full metrics: Confusion Matrix heatmaps, Accuracy, Precision, Recall, F1-Score, Cross-Validation, and ROC-AUC curves. |
+| **Package Regression** | Continuous salary prediction (in LPA) using Linear Regression, Ridge, and Random Forest with MAE, RMSE, $R^2$, and feature importance insights. |
+| **Student Segmentation & Clustering** | Unsupervised **K-Means Clustering** with interactive **Elbow Method (WCSS)** and Silhouette scores. Automated assignment to **Tier 1 (Top Performers)**, **Tier 2 (Moderate)**, and **Tier 3 (Needs Foundation)** with institutional intervention blueprints. |
 | **Student Self-Service Portal** | Applied Analytics | Personalized recruitment tier eligibility checker (Super Dream, Dream, Core IT, Mass), 'What-if' placement simulator, multivariate Skill Gap Radar Chart, and 4-phase milestone roadmap. |
 | **Export & Reporting** | Reporting | 1-Click downloads of Cleaned CSVs, Clustered Student Segmentations with Tiers, Model Performance logs, and printable Executive Placement Dossiers (HTML). |
 
@@ -91,13 +98,13 @@ OK
 1. **Executive Dashboard:**
    - Real-time KPIs: Total Candidates, Placement Ratio (%), Average Offer Package (LPA), Highest Package.
    - Interactive Plotly figures: Placed vs Unplaced donut chart, Branch-wise distribution, CGPA vs Coding competence scatter plot, and Salary Package histogram.
-2. **Data Preprocessing & EDA (CO1):**
+2. **Data Preprocessing & Exploratory Analysis:**
    - Upload new historical datasets (CSV / Excel) or reset to the 650-record lab benchmark.
    - Missing value detector: Shows missing counts and percentages per feature; choose Mean, Median, Mode, or Drop strategy.
    - Outlier detector: Inspect box plots, toggle between **IQR Fence** and **Z-Score (|z| > 3.0)**, and choose **Winsorization (Cap)** or **Drop Rows**.
    - Categorical Encoding: Toggle between One-Hot and Label Encoding.
    - Feature Scaling & PCA: Select StandardScaler vs MinMaxScaler, adjust PCA component slider, view the **Scree Plot (Explained Variance %)**, and inspect the 2D PCA cluster projection and eigenvector loading matrix.
-3. **Predictive Modeling & Model Evaluation (CO2 & CO4):**
+3. **Predictive Modeling & Model Evaluation:**
    - Retrain models with custom hyperparameter sliders (Test Split, CV Folds, KNN $k$, Decision Tree Max Depth, SVM Kernel).
    - Side-by-side benchmark table: **Accuracy, Precision, Recall, F1-Score, ROC-AUC, and Cross-Validation (Mean ± Std)**.
    - Diagnostics tabs:
@@ -105,7 +112,7 @@ OK
      - **ROC Curves:** Multi-model comparative ROC curves on a single canvas with AUC values.
      - **Feature Importances:** Gini importance bar chart highlighting top student placement determinants.
    - **Continuous Package Regression:** Linear Regression, Ridge, and Random Forest predicting packages in LPA with $R^2$, MAE, RMSE, and an Actual vs Predicted scatter plot.
-4. **Student Segmentation & Clustering (CO3):**
+4. **Student Segmentation & Clustering:**
    - **Elbow Curve:** Within-Cluster Sum of Squares (Inertia) and Silhouette Scores across $k=2$ to $k=8$.
    - **Performance Tiers:** Clusters automatically ranked into **Tier 1 (Top Performers)**, **Tier 2 (Moderate)**, and **Tier 3 (Needs Foundation)**.
    - **2D & 3D Interactive PCA Cluster Plots:** Hover over student markers to see Roll ID, Name, CGPA, and Tier.
